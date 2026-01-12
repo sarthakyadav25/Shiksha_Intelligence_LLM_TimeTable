@@ -1,0 +1,60 @@
+# --- Environments ---
+# Virtual Environments (Requested)
+venv/
+env/
+.venv/
+.env
+
+# --- Byte-compiled / Optimized / DLL files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Distribution / Packaging ---
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Unit Test / Coverage reports ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+
+# --- IDEs / Editors (Optional but recommended) ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- Local Settings ---
+# Local settings files often used in Django/Flask
+local_settings.py
+db.sqlite3
